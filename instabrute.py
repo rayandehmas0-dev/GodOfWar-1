@@ -37,7 +37,7 @@ def analyze_password(password: str) -> dict:
         findings.append("Use a broader mix of character types, or choose a longer passphrase.")
     if password.lower() in COMMON_PASSWORDS:
         findings.append("This is a commonly used weak password.")
-    if re.search(r"(.)\\1{3,}", password):
+    if re.search(r"(.)\1{3,}", password):
         findings.append("Avoid long runs of the same character.")
     if re.search(r"(0123|1234|2345|3456|4567|5678|6789|abcd|qwerty)", password.lower()):
         findings.append("Avoid predictable keyboard or numeric sequences.")
