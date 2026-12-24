@@ -1,15 +1,26 @@
-# GodOfWar
+# Instabrute
 
-A simple clone of God of War game in Unity3d and C#.
+Instabrute is a **local-only defensive password-strength auditor** for passwords you own or are authorized to assess.
 
-## Technology
+## Safety and privacy
+- No login attempts, account targeting, credential stuffing, or network requests.
+- Passwords are read interactively with hidden terminal input.
+- Passwords are never written to disk or included in reports.
+- Use only for your own passwords or an explicitly authorized security review.
 
-* Unity3d
-* C#
+## Requirements
+- Python 3.10+
+- Standard library only
 
-## How to run?
+## Run
+```bash
+python3 instabrute.py
+```
 
-1. Clone the repo
-2. Open the project in Unity
+Run tests:
+```bash
+python3 -m unittest discover -s tests -v
+```
 
-&#9400; 3ayzeen Netkharrag 2018
+## What it checks
+Length, character variety, common weak patterns, repeated characters, and simple sequences. This is a heuristic, not a guarantee that a password has never been exposed. Prefer a unique passphrase and enable multi-factor authentication where available.
